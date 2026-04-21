@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Lecture Hub</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Glass Card */
+.login-container{
+background: rgba(255,255,255,0.1);
+padding:40px;
+border-radius:20px;
+backdrop-filter: blur(10px);
+text-align:center;
+color:white;
+width:320px;
+}
+
+.login-container h2{
+margin-bottom:20px;
+}
+
+/* Inputs */
+.login-container input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+outline:none;
+}
+
+/* Button */
+.login-container button{
+width:100%;
+padding:12px;
+background:#ff7a18;
+border:none;
+border-radius:10px;
+color:white;
+font-weight:bold;
+cursor:pointer;
+margin-top:10px;
+transition:0.3s;
+}
+
+.login-container button:hover{
+background:#ff512f;
+}
+
+.signup-link{
+margin-top:15px;
+display:block;
+color:white;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+<h2>📚 Lecture Hub Login</h2>
+
+<input type="email" id="email" placeholder="Email">
+<input type="password" id="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<p id="error" style="margin-top:10px;color:#ffcccb;"></p>
+
+<a href="signup.html" class="signup-link">Create New Account</a>
+
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>
